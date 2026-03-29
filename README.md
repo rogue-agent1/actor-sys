@@ -1,14 +1,11 @@
-# actor-sys
+# actor_sys
 
-Actor model framework with message passing, supervision, and lifecycle management
+actor_sys: Actor model message-passing system.
+
+Single-file, zero-dependency Python CLI.
 
 ## Usage
 
 ```bash
-python3 actor_sys.py --help
+python3 actor_sys.py test
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+ stdlib only)
-- Single file implementation
